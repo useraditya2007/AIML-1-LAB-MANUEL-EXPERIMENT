@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu Example</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        .navbar{
+            background-color:rgb(40, 33, 33);
+            overflow: hidden;
+        }
+        
+        .navbar a{
+            float: left;
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+        }
+
+        .navbar a:hover{
+            background-color: #575757;
+        }
+   
+        .clear{
+            clear: both;
+        }
+
+        .block-box{
+            display: block;
+            background-color: lightblue;
+            padding: 15px;
+            margin-top: 20px;
+            border: 2px solid blue;
+        }
+
+        .inline-text{
+            display: inline;
+            background-color: yellow;
+            padding: 5px;
+        }
+
+        .box{
+            display: inline-block;
+            width: 120px;
+            height: 70px;
+            background-color: lightgreen;
+            border: 2px solid green;
+            text-align: center;
+            line-height: 70px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Navigation Menu Example</h1>
+
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+
+    
+    <div class="clear"></div>
+
+    <div class="block-box">
+        This is a Block Element (display: block).
+    </div>
+
+    <br>
+
+    <span class="inline-text">Inline Item 1</span>
+    <span class="inline-text">Inline Item 2</span>
+    <span class="inline-text">Inline Item 3</span>
+
+    <h2>Inline-Block Elements</h2>
+
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+
+</body>
+</html>
