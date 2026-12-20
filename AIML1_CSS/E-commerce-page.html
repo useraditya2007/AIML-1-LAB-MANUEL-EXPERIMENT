@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <head>
+        <title>E-Commerce_webpage</title>
+
+        <style>
+            fieldset{
+                align-items: center;
+                margin: 30px auto;
+                border-color:darkgreen;
+                padding: 3px;
+                border-width: 6px;
+            }
+
+            .outer {
+                display: inline-block;
+                width: 100%;
+                box-sizing: border-box;
+                border: 1px solid #ccc;
+                padding:10px;
+                background-color:lightgray;
+
+            }
+            .inner1{
+                text-align: center;
+                font-size: 20px;
+                width: 95%;
+                height: 30px;
+                background-color: lightblue;
+                color: red;
+                border-color: purple;
+                border-width: 2px;
+                border-style: solid;
+                align-items: center;
+            }   
+            body{
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                background-color: #f4f4f4;
+            }
+
+            .product-container {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 20px;
+            }
+
+            .image {
+                display:block;
+                display: flex;
+                flex-direction: column;
+                width: 200px;
+                height: 200px;
+                margin: 10px;
+                border: 1px solid #ccc;
+                border-radius: 10px;
+                overflow: hidden;
+                background-color: #fff;
+            }
+
+            .title {
+                display: block;
+                font-size: 18px;
+                text-align: center;
+                margin-top: 10px;
+            }
+
+            .price {
+                text-align: center;
+                color: #780856;
+            } 
+            .description {
+                text-align: center;
+                margin-top: 10px;
+            }
+            .purchase-button {
+                display: block;
+                margin: 10px auto;
+                padding: 10px 20px;
+                background-color:  green;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <fieldset>
+        <div class="outer">
+                <h1 style="text-align: center;"><u>E-Commerce Webpage</u></h1>
+                <p style="text-align: center;">Welcome to our E-commerce store.</p>
+                <hr>
+            <div class="inner1"> Shop Easy</div>
+
+            <div class="product-container">
+                <div class="image">
+                    <img src="https://www.vhv.rs/dpng/d/602-6021348_plain-blue-t-shirt-transparent-background-png-plain.png" alt="A plain blue crew-neck T-shirt shown from the front against a clean light background"  width="200px" height="200px">
+                </div>
+                    <div>
+                    <h2 class="title">Classic Cotton T-Shirt </h2>
+                    <br>
+                    <p class="price">₹2,999</p>
+                    <p class="description">
+                        This classic cotton t-shirt is made from 100% organic cotton, providing comfort and breathability. Available in various colors and sizes, it's perfect for casual wear.
+                    </p>
+                    <br>
+                    <br>
+                    <button class="purchase-button">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </fieldset>
+    </body>
+
+</html>
