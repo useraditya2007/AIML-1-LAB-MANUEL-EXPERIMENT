@@ -1,0 +1,41 @@
+.container{
+    height:400px;
+    width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid black;
+    display: flex;/*default row*/
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;/*vertical centered*/
+    /* gap: 5px 20px;both row and column gap */
+    /*default order is zero, if we want to change the order of the items we can use order property*/
+
+}
+
+.item{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    background-color: red;
+    text-align: center;
+    line-height: 100px;
+    background-color: blue;
+}
+.item3{
+    order: -1;/*this will move the item3 to the first position*/
+    flex-shrink: 3;/*this will prevent the item3 from shrinking*/
+}
+.item{
+    flex-grow: 1;/*this will make the items grow to fill the available space*/
+}
+.item2{
+        flex-grow: 2;/*this will make the item2 grow twice as much as the other items*/
+        align-self: flex-end;/*this will align the item2 to the top of the container*/
+}
+/*5px 10px gray shadow*/
+.item{
+    box-shadow: 5px 10px gray;
+    border-radius: 20px;
+}
