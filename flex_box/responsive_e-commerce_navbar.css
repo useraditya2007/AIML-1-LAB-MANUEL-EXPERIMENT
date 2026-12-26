@@ -1,0 +1,86 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    height:500px;
+    background-color:lightgray;
+    border-width:5px;
+    border-color:violet;
+    background-image:url("https://img.magnific.com/premium-vector/online-shopping-social-media-website-e-commerce-icon-technology-blue-background-shop-payment_252172-1763.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position: center;
+    padding : 10px 20px;
+}
+
+
+
+.navbar {
+    background-color:#333;
+    color:aliceblue;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:15px 20px;
+    flex-wrap:wrap;
+
+
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.inner1{
+    display:flex;
+    background-color:#333;
+    gap:40px;
+
+}
+
+.inner1 a, .action a{
+    color:white;
+    text-decoration:none;
+    font-size:14px; 
+}
+
+.inner1 a:hover{
+    color:orange;
+}
+
+.action{
+    display:flex;
+    gap:15px;
+}
+
+#check{
+    display:none;
+}
+
+.hamburger{
+    display:none;
+    font-size:25px;
+    cursor:pointer;
+}
+
+
+@media (max-width:768px){
+    .hamburger{
+        display:block;
+    }
+
+    .inner1{
+        display:none;
+        width:100%;
+        flex-direction: column;
+        background-color:#333;
+        text-align:center;
+        padding:15px 0px;
+        gap:15px;
+        order:4;
+    }
+
+    #check:checked ~ .inner1{
+        display:flex;
+    }
+}
