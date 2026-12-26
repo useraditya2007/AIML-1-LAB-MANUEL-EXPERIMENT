@@ -12,8 +12,6 @@ body{
     padding : 10px 20px;
 }
 
-
-
 .navbar {
     background-color:#333;
     color:aliceblue;
@@ -22,8 +20,6 @@ body{
     align-items:center;
     padding:15px 20px;
     flex-wrap:wrap;
-
-
 }
 
 .logo{
@@ -35,7 +31,6 @@ body{
     display:flex;
     background-color:#333;
     gap:40px;
-
 }
 
 .inner1 a, .action a{
@@ -62,7 +57,6 @@ body{
     font-size:25px;
     cursor:pointer;
 }
-
 
 @media (max-width:768px){
     .hamburger{
