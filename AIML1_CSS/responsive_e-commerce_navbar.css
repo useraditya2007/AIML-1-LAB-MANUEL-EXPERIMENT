@@ -77,4 +77,6 @@ body{
     #check:checked ~ .inner1{
         display:flex;
     }
+
+    
 }
